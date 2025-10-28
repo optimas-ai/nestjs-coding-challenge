@@ -79,7 +79,7 @@ Add `users` + `auth` modules.
   "pageSize": 10,
   "total": 23
 }
-
+```
 
 ### Notes
 - Keep .env simple (e.g., DATABASE_URL="file:./dev.db", JWT_SECRET="devsecret")
